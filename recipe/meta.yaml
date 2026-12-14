@@ -14,7 +14,7 @@ source:
     - patches_for_conda_forge.patch
 
 build:
-  number: 0
+  number: 1
   # https://abi-laboratory.pro/index.php?view=timeline&l=glfw
   run_exports:
     - {{ pin_subpackage('glfw', max_pin='x') }}
